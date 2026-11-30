@@ -4,7 +4,9 @@
 
 **[Скачать v0.4.47 Beta](https://github.com/JamGoLtroN/Patapon-Creation-Preview/releases/download/v0.4.47-beta/PataponCreationPreview-v0.4.47-beta.zip)** · [English documentation](README.md)
 
-![Предпросмотр](screenshots/preview-ru.jpg)
+![Анимированный предпросмотр — английский интерфейс](screenshots/preview-en.gif)
+
+![Русский интерфейс](screenshots/preview-ru.jpg)
 
 ## Возможности
 
