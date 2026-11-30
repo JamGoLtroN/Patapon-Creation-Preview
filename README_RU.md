@@ -2,7 +2,7 @@
 
 Анимированный предпросмотр рождения патапонов для **Patapon 1 в PATAPON 1+2 REPLAY (Windows)**. Показывает будущего юнита, экипировку, стоимость и расчётные характеристики до расходования материалов.
 
-[English documentation](README.md)
+**[Скачать v0.4.47 Beta](https://github.com/JamGoLtroN/Patapon-Creation-Preview/releases/download/v0.4.47-beta/PataponCreationPreview-v0.4.47-beta.zip)** · [English documentation](README.md)
 
 ![Предпросмотр](screenshots/preview-ru.jpg)
 
@@ -14,7 +14,7 @@
 
 Только Patapon 1. Требуется совместимый BepInEx Unity IL2CPP с созданными interop-сборками. Поддерживается проверенный GameAssembly.dll (SHA-256 указан в английской документации). Другие версии игры, включая отдельную проверку Steam, пока не подтверждены.
 
-Сделайте резервную копию сохранений. После установки совместимого BepInEx запустите игру один раз, закройте её и поместите готовый PataponCreationPreview.dll в `BepInEx/plugins/`, удалив старые копии мода. В этом архиве только исходники, готового DLL нет.
+Сделайте резервную копию сохранений. После установки совместимого BepInEx запустите игру один раз, закройте её и поместите готовый PataponCreationPreview.dll в `BepInEx/plugins/`, удалив старые копии мода. Готовый DLL находится в [архиве релиза](https://github.com/JamGoLtroN/Patapon-Creation-Preview/releases/download/v0.4.47-beta/PataponCreationPreview-v0.4.47-beta.zip). Распакуйте его перед установкой. BepInEx в архив не входит.
 
 Для сборки нужны .NET SDK 6 или 8, PowerShell и собственная установленная игра с interop-сборками. Запустите `Build.ps1` с параметром `-GameDir` или используйте Manager. Результат: `bin/Release/net6.0/PataponCreationPreview.dll`.
 
