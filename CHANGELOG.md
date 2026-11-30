@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.4.47 (release preparation)
+## 0.4.47 Beta — first public release
 - English and Russian user documentation.
 - No functional changes from tested 0.4.46.
 
@@ -12,4 +12,3 @@
 
 ## Earlier development
 - Animated preview, equipment, rare unit models, reconstructed statistics, caching and inventory visibility fixes.
-- See README.txt for the detailed development history.
