@@ -4,7 +4,9 @@ An animated unit creation preview for **PATAPON 1 in PATAPON 1+2 REPLAY (Windows
 
 **[Download v0.4.47 Beta](https://github.com/JamGoLtroN/Patapon-Creation-Preview/releases/download/v0.4.47-beta/PataponCreationPreview-v0.4.47-beta.zip)** · [Release notes](https://github.com/JamGoLtroN/Patapon-Creation-Preview/releases/tag/v0.4.47-beta) · [Русская документация](README_RU.md)
 
-![Russian interface demonstration](screenshots/preview-ru.jpg)
+![Animated creation preview — English interface](screenshots/preview-en.gif)
+
+[Russian interface screenshot](screenshots/preview-ru.jpg)
 
 ## Features
 
