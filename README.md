@@ -4,7 +4,7 @@ Animated unit creation preview for **PATAPON 1 in PATAPON 1+2 REPLAY (Windows PC
 
 [Русская документация](README_RU.md)
 
-**Status:** Public beta preparation. Downloads are not yet published.
+**Status:** v0.4.47 Beta — release files pending upload.
 
 ## Features
 
@@ -39,4 +39,12 @@ Provide the plugin version, game build, BepInEx version, reproduction steps and 
 
 ## Rights
 
-Unofficial fan project, not affiliated with the game publisher. Game names and assets belong to their respective owners. Code licensing and embedded artwork provenance are pending review. No game binaries are distributed here.
+Unofficial fan project, not affiliated with the game publisher. Game names and assets belong to their respective owners. Original plugin code and project-generated decorative artwork are offered under the MIT license (see LICENSE). The artwork was generated for this project; third-party game assets are not licensed by this project. No game binaries are distributed here.
+
+## Build from source
+
+Use `Build.ps1` with your own game installation and generated BepInEx interop assemblies. Requires .NET SDK 6 or 8 and PowerShell.
+
+## Downloads
+
+[GitHub Releases](https://github.com/JamGoLtroN/Patapon-Creation-Preview/releases)
