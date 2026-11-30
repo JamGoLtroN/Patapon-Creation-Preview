@@ -1,0 +1,12 @@
+bin/
+obj/
+.vs/
+*.user
+*.dll
+*.pdb
+*.log
+*.zip
+*.mp4
+BepInEx/
+GameAssembly.dll
+global-metadata.dat
