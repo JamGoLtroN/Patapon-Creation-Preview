@@ -1,11 +1,15 @@
 # Changelog
 
-## 0.4.47 — release preparation
+## 0.4.47 (release preparation)
+- English and Russian user documentation.
+- No functional changes from tested 0.4.46.
 
-- English and Russian documentation.
-- English and Russian preview interface, including localized graphic headers.
-- Reduced default diagnostic logging.
-- Animated previews, equipment and reconstructed stats for PATAPON 1.
-- Known limitations: occasional weapon flicker, slight Kibapon offset, incomplete late-game validation.
+## 0.4.46
+- Reduced default diagnostics for new configurations.
 
-Public beta release files are pending upload.
+## 0.4.44–0.4.45
+- English/Russian/automatic label selection and localized artwork header.
+
+## Earlier development
+- Animated preview, equipment, rare unit models, reconstructed statistics, caching and inventory visibility fixes.
+- See README.txt for the detailed development history.
