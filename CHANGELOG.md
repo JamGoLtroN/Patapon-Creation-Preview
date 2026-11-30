@@ -8,4 +8,4 @@
 - Animated previews, equipment and reconstructed stats for PATAPON 1.
 - Known limitations: occasional weapon flicker, slight Kibapon offset, incomplete late-game validation.
 
-Public beta distribution is pending resource and license review.
+Public beta release files are pending upload.
