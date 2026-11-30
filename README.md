@@ -2,7 +2,7 @@
 
 An animated unit creation preview for **PATAPON 1 in PATAPON 1+2 REPLAY (Windows PC)**. See the prospective unit, its equipment, creation cost and reconstructed combat statistics before spending materials at the Tree of Life.
 
-[Русская документация](README_RU.md)
+**[Download v0.4.47 Beta](https://github.com/JamGoLtroN/Patapon-Creation-Preview/releases/download/v0.4.47-beta/PataponCreationPreview-v0.4.47-beta.zip)** · [Release notes](https://github.com/JamGoLtroN/Patapon-Creation-Preview/releases/tag/v0.4.47-beta) · [Русская документация](README_RU.md)
 
 ![Russian interface demonstration](screenshots/preview-ru.jpg)
 
@@ -24,7 +24,7 @@ Experimental beta. Supports PATAPON 1 only. Requires BepInEx Unity IL2CPP with c
 2. Close the game. Place `PataponCreationPreview.dll` in `BepInEx/plugins/`. Remove older copies of the same plugin.
 3. Launch the game and open the Tree of Life creation menu.
 
-Download the release ZIP from GitHub Releases. This source archive does not include a compiled DLL or BepInEx. Do not copy game DLLs from another installation.
+Download and extract the [release ZIP](https://github.com/JamGoLtroN/Patapon-Creation-Preview/releases/download/v0.4.47-beta/PataponCreationPreview-v0.4.47-beta.zip). The source archive does not include a compiled DLL or BepInEx. Do not copy game DLLs from another installation.
 
 ## Build locally
 
